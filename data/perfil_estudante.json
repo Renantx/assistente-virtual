@@ -1,0 +1,34 @@
+{
+  "nome": "Ana Costa",
+  "idade": 22,
+  "curso": "Ciência da Computação",
+  "semestre": 4,
+  "estilo_aprendizado": "visual e prático",
+  "objetivo_principal": "Passar em todas as matérias do semestre com média acima de 7",
+  "horas_estudo_semana": 15,
+  "dificuldades": [
+  "Algoritmos e Estruturas de Dados",
+  "Banco de Dados - SQL avançado"
+  ],
+  "pontos_fortes": [
+  "Programação Web",
+  "Lógica de Programação"
+  ],
+  "metas": [
+    {
+      "meta": "Aprovar em Algoritmos",
+      "prazo": "2026-07-15",
+      "progresso_percentual": 60
+    },
+    {
+      "meta": "Dominar SQL JOINs e subconsultas",
+      "prazo": "2026-07-12",
+      "progresso_percentual": 45
+    },
+    {
+      "meta": "Entregar projeto de Desenvolvimento Web",
+      "prazo": "2026-07-20",
+      "progresso_percentual": 75
+    }
+  ]
+}

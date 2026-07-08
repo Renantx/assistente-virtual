@@ -1,0 +1,7 @@
+data,materia,topico,duracao_minutos,resultado,observacao
+2026-06-28,Algoritmos e Estruturas de Dados,Recursão,90,em_andamento,Conceito entendido parcialmente
+2026-06-30,Banco de Dados,SQL JOINs,60,em_andamento,Dificuldade com LEFT JOIN
+2026-07-01,Desenvolvimento Web,API REST,120,concluido,Integração funcionando
+2026-07-03,Algoritmos e Estruturas de Dados,Big O,45,concluido,Exercícios resolvidos
+2026-07-05,Banco de Dados,Normalização,75,em_andamento,Revisar 3FN
+2026-07-06,Engenharia de Software,Scrum,50,concluido,Leitura do material base

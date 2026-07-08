@@ -1,0 +1,54 @@
+[
+  {
+    "nome": "Algoritmos e Estruturas de Dados",
+    "professor": "Prof. Marcos",
+    "carga_horaria_semanal": 4,
+    "proxima_avaliacao": "2026-07-15",
+    "topicos": [
+      "Recursão",
+      "Árvores binárias",
+      "Ordenação (quicksort, mergesort)",
+      "Complexidade Big O"
+    ],
+    "material_recomendado": "Slides da aula 8-12, lista de exercícios 3"
+  },
+  {
+    "nome": "Banco de Dados",
+    "professor": "Profa. Helena",
+    "carga_horaria_semanal": 3,
+    "proxima_avaliacao": "2026-07-12",
+    "topicos": [
+      "Modelagem relacional",
+      "Normalização (1FN, 2FN, 3FN)",
+      "SQL JOINs",
+      "Subconsultas"
+    ],
+    "material_recomendado": "Capítulos 4-6 do livro, laboratório SQL"
+  },
+  {
+    "nome": "Desenvolvimento Web",
+    "professor": "Prof. Ricardo",
+    "carga_horaria_semanal": 4,
+    "proxima_avaliacao": "2026-07-20",
+    "topicos": [
+      "HTML semântico",
+      "CSS Flexbox e Grid",
+      "JavaScript DOM",
+      "Consumo de APIs REST"
+    ],
+    "material_recomendado": "Documentação MDN, repositório do projeto"
+  },
+  {
+    "nome": "Engenharia de Software",
+    "professor": "Profa. Carla",
+    "carga_horaria_semanal": 2,
+    "proxima_avaliacao": "2026-07-25",
+    "topicos": [
+      "Requisitos",
+      "Diagramas UML",
+      "Metodologias ágeis",
+      "Testes de software"
+    ],
+    "material_recomendado": "Artigo sobre Scrum, estudo de caso da aula 6"
+  }
+]
